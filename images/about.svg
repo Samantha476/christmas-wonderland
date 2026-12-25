@@ -1,0 +1,348 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <!-- Christmas Wonderland 2026 — About section: cozy Christmas living room (original artwork) -->
+  <defs>
+    <linearGradient id="wallGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FBEBD2"/>
+      <stop offset="1" stop-color="#E9CFA6"/>
+    </linearGradient>
+    <radialGradient id="wallWarm" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFDF9E" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#FFDF9E" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="floorGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#C98B52"/>
+      <stop offset="1" stop-color="#96582C"/>
+    </linearGradient>
+    <linearGradient id="nightSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#102A4C"/>
+      <stop offset="1" stop-color="#2E5887"/>
+    </linearGradient>
+    <linearGradient id="curtainGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8E1B1B"/>
+      <stop offset="0.45" stop-color="#C62828"/>
+      <stop offset="1" stop-color="#7E1616"/>
+    </linearGradient>
+    <linearGradient id="mantelWood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8B5E34"/>
+      <stop offset="1" stop-color="#5A3A22"/>
+    </linearGradient>
+    <linearGradient id="fireBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#EBD9C0"/>
+      <stop offset="1" stop-color="#C9A883"/>
+    </linearGradient>
+    <linearGradient id="hearthDark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2B1A12"/>
+      <stop offset="1" stop-color="#120B08"/>
+    </linearGradient>
+    <radialGradient id="fireGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFD36B" stop-opacity="0.9"/>
+      <stop offset="0.45" stop-color="#F97316" stop-opacity="0.4"/>
+      <stop offset="1" stop-color="#F97316" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="flameOuter" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFC24D"/>
+      <stop offset="1" stop-color="#F97316"/>
+    </linearGradient>
+    <linearGradient id="flameInner" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFF6CC"/>
+      <stop offset="1" stop-color="#FFD36B"/>
+    </linearGradient>
+    <radialGradient id="goldGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFE9A8" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#F5C542" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="treeA" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0F3B26"/>
+      <stop offset="0.5" stop-color="#1B5E39"/>
+      <stop offset="1" stop-color="#0D3120"/>
+    </linearGradient>
+    <linearGradient id="treeB" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#14532D"/>
+      <stop offset="0.5" stop-color="#237A47"/>
+      <stop offset="1" stop-color="#0F3B26"/>
+    </linearGradient>
+    <linearGradient id="treeC" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1B6A3E"/>
+      <stop offset="0.5" stop-color="#2F9259"/>
+      <stop offset="1" stop-color="#14532D"/>
+    </linearGradient>
+    <linearGradient id="potGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#B8860B"/>
+      <stop offset="0.5" stop-color="#F5C542"/>
+      <stop offset="1" stop-color="#B8860B"/>
+    </linearGradient>
+    <linearGradient id="stockRed" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E53935"/>
+      <stop offset="1" stop-color="#8E1B1B"/>
+    </linearGradient>
+    <linearGradient id="stockGreen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2F9259"/>
+      <stop offset="1" stop-color="#14532D"/>
+    </linearGradient>
+    <radialGradient id="vignette" cx="0.5" cy="0.45" r="0.75">
+      <stop offset="0.6" stop-color="#2B1608" stop-opacity="0"/>
+      <stop offset="1" stop-color="#2B1608" stop-opacity="0.32"/>
+    </radialGradient>
+    <clipPath id="winClip">
+      <rect x="64" y="78" width="212" height="240" rx="3"/>
+    </clipPath>
+    <filter id="softBlur" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+  </defs>
+
+  <!-- Wall -->
+  <rect width="800" height="455" fill="url(#wallGrad)"/>
+  <ellipse cx="440" cy="330" rx="380" ry="250" fill="url(#wallWarm)"/>
+
+  <!-- Floor -->
+  <rect y="455" width="800" height="145" fill="url(#floorGrad)"/>
+  <g stroke="#7A4A26" stroke-width="2" opacity="0.35">
+    <line x1="0" y1="492" x2="800" y2="492"/>
+    <line x1="0" y1="532" x2="800" y2="532"/>
+    <line x1="0" y1="572" x2="800" y2="572"/>
+    <line x1="150" y1="455" x2="90" y2="600"/>
+    <line x1="330" y1="455" x2="310" y2="600"/>
+    <line x1="520" y1="455" x2="540" y2="600"/>
+    <line x1="710" y1="455" x2="770" y2="600"/>
+  </g>
+  <rect y="447" width="800" height="10" fill="#7A4A26"/>
+  <rect y="447" width="800" height="3" fill="#A87749" opacity="0.8"/>
+
+  <!-- Window with snowy night view -->
+  <g>
+    <rect x="50" y="64" width="240" height="268" rx="8" fill="#4A2E1A"/>
+    <rect x="64" y="78" width="212" height="240" fill="url(#nightSky)"/>
+    <g clip-path="url(#winClip)">
+      <circle cx="232" cy="122" r="44" fill="#FFF4C8" opacity="0.22" filter="url(#softBlur)"/>
+      <circle cx="232" cy="122" r="22" fill="#FFF4C8"/>
+      <g fill="#FFFFFF">
+        <circle cx="90" cy="100" r="2"/><circle cx="130" cy="128" r="1.6"/>
+        <circle cx="170" cy="100" r="1.8"/><circle cx="200" cy="160" r="1.5"/>
+        <circle cx="110" cy="160" r="1.4"/><circle cx="250" cy="170" r="1.8"/>
+        <circle cx="150" cy="190" r="1.3"/><circle cx="80" cy="140" r="1.2"/>
+      </g>
+      <path d="M64 252 Q 120 226 170 250 T 276 240 V318 H64 Z" fill="#173352"/>
+      <g fill="#0E2B1F">
+        <path d="M92 262 L106 294 H78 Z"/><path d="M118 256 L134 294 H102 Z"/>
+        <path d="M196 258 L212 294 H180 Z"/><path d="M236 266 L250 294 H222 Z"/>
+      </g>
+      <path d="M64 272 Q 130 250 190 272 T 276 262 V318 H64 Z" fill="#E8F1FB"/>
+      <path d="M64 296 Q 150 282 276 296 V318 H64 Z" fill="#FFFFFF"/>
+      <g fill="#FFFFFF" opacity="0.9">
+        <circle cx="100" cy="200" r="2.4"/><circle cx="140" cy="224" r="2"/>
+        <circle cx="220" cy="210" r="2.2"/><circle cx="182" cy="232" r="1.8"/>
+        <circle cx="246" cy="240" r="2"/><circle cx="120" cy="245" r="1.6"/>
+      </g>
+    </g>
+    <!-- mullions -->
+    <rect x="166" y="78" width="8" height="240" fill="#4A2E1A"/>
+    <rect x="64" y="194" width="212" height="8" fill="#4A2E1A"/>
+    <rect x="168" y="78" width="2" height="240" fill="#7A5A3A" opacity="0.6"/>
+    <rect x="64" y="196" width="212" height="2" fill="#7A5A3A" opacity="0.6"/>
+    <!-- sill -->
+    <rect x="38" y="328" width="264" height="13" rx="4" fill="#5A3A22"/>
+    <rect x="38" y="328" width="264" height="4" rx="2" fill="#8B5E34"/>
+    <!-- curtain rod -->
+    <rect x="22" y="50" width="296" height="12" rx="6" fill="#3A2515"/>
+    <circle cx="24" cy="56" r="9" fill="#F5C542"/>
+    <circle cx="316" cy="56" r="9" fill="#F5C542"/>
+    <!-- curtains -->
+    <path d="M36 62 C 62 130, 70 230, 44 332 L 98 332 C 86 240, 92 140, 124 62 Z" fill="url(#curtainGrad)"/>
+    <path d="M60 62 C 80 140, 82 240, 68 332" stroke="#7E1616" stroke-width="4" fill="none" opacity="0.65"/>
+    <path d="M84 62 C 98 140, 96 240, 84 332" stroke="#E53935" stroke-width="3" fill="none" opacity="0.4"/>
+    <path d="M310 62 C 282 130, 274 230, 300 332 L 246 332 C 258 240, 252 140, 220 62 Z" fill="url(#curtainGrad)"/>
+    <path d="M286 62 C 266 140, 264 240, 278 332" stroke="#7E1616" stroke-width="4" fill="none" opacity="0.65"/>
+    <path d="M262 62 C 248 140, 250 240, 262 332" stroke="#E53935" stroke-width="3" fill="none" opacity="0.4"/>
+  </g>
+
+  <!-- Wreath on wall above the mantel -->
+  <g>
+    <line x1="440" y1="104" x2="440" y2="128" stroke="#3A2515" stroke-width="3"/>
+    <circle cx="440" cy="184" r="56" fill="none" stroke="#14532D" stroke-width="30"/>
+    <circle cx="440" cy="184" r="56" fill="none" stroke="#237A47" stroke-width="20" stroke-dasharray="3 8"/>
+    <circle cx="440" cy="184" r="66" fill="none" stroke="#1B5E39" stroke-width="10" stroke-dasharray="2 10" opacity="0.8"/>
+    <circle cx="440" cy="184" r="46" fill="none" stroke="#0F3B26" stroke-width="8" opacity="0.7"/>
+    <g fill="#C62828">
+      <circle cx="408" cy="148" r="5"/><circle cx="470" cy="146" r="5"/>
+      <circle cx="394" cy="180" r="5"/><circle cx="486" cy="182" r="5"/>
+      <circle cx="420" cy="222" r="5"/><circle cx="462" cy="224" r="5"/>
+      <circle cx="440" cy="130" r="5"/>
+    </g>
+    <g fill="#FFD9D9" opacity="0.7">
+      <circle cx="406.5" cy="146.5" r="1.6"/><circle cx="468.5" cy="144.5" r="1.6"/>
+      <circle cx="392.5" cy="178.5" r="1.6"/><circle cx="484.5" cy="180.5" r="1.6"/>
+    </g>
+    <!-- bow -->
+    <g transform="translate(440,246)">
+      <ellipse cx="-17" cy="-6" rx="17" ry="11" fill="#C62828" transform="rotate(-22 -17 -6)"/>
+      <ellipse cx="17" cy="-6" rx="17" ry="11" fill="#C62828" transform="rotate(22 17 -6)"/>
+      <ellipse cx="-17" cy="-6" rx="9" ry="5" fill="#E53935" transform="rotate(-22 -17 -6)" opacity="0.8"/>
+      <ellipse cx="17" cy="-6" rx="9" ry="5" fill="#E53935" transform="rotate(22 17 -6)" opacity="0.8"/>
+      <path d="M-6 0 L-18 26 L-4 22 L0 6 Z" fill="#8E1B1B"/>
+      <path d="M6 0 L18 26 L4 22 L0 6 Z" fill="#8E1B1B"/>
+      <circle cx="0" cy="-2" r="7" fill="#F5C542"/>
+    </g>
+  </g>
+
+  <!-- Fireplace -->
+  <g>
+    <ellipse cx="440" cy="440" rx="250" ry="60" fill="url(#fireGlow)" opacity="0.55"/>
+    <rect x="314" y="306" width="252" height="166" rx="4" fill="url(#fireBody)"/>
+    <g stroke="#B8926A" stroke-width="2" opacity="0.55">
+      <line x1="314" y1="336" x2="566" y2="336"/>
+      <line x1="314" y1="378" x2="566" y2="378"/>
+      <line x1="314" y1="420" x2="566" y2="420"/>
+    </g>
+    <!-- mantel shelf -->
+    <rect x="298" y="286" width="284" height="22" rx="5" fill="url(#mantelWood)"/>
+    <rect x="298" y="286" width="284" height="6" rx="3" fill="#A87749" opacity="0.85"/>
+    <rect x="326" y="308" width="20" height="10" fill="#5A3A22"/>
+    <rect x="534" y="308" width="20" height="10" fill="#5A3A22"/>
+    <!-- fireplace opening -->
+    <path d="M372 468 V396 Q372 352 440 352 Q508 352 508 396 V468 Z" fill="url(#hearthDark)"/>
+    <ellipse cx="440" cy="432" rx="72" ry="40" fill="url(#fireGlow)"/>
+    <!-- logs -->
+    <rect x="392" y="446" width="96" height="14" rx="7" fill="#5B3A1E" transform="rotate(-4 440 453)"/>
+    <rect x="398" y="436" width="86" height="12" rx="6" fill="#7A4A26" transform="rotate(5 440 442)"/>
+    <!-- flames -->
+    <path d="M440 374 C 458 396 470 414 462 436 C 456 450 444 452 434 448 C 418 442 412 422 424 404 C 432 390 436 382 440 374 Z" fill="url(#flameOuter)"/>
+    <path d="M440 398 C 450 412 456 422 450 436 C 446 444 436 444 432 438 C 426 428 430 414 440 398 Z" fill="url(#flameInner)"/>
+    <path d="M412 432 C 418 418 424 412 426 400 C 436 414 440 430 432 442 C 424 448 412 442 412 432 Z" fill="#F5A623" opacity="0.9"/>
+    <path d="M468 432 C 464 420 458 414 456 404 C 448 416 444 430 452 440 C 460 446 470 442 468 432 Z" fill="#F5A623" opacity="0.9"/>
+    <g fill="#FFD36B">
+      <circle cx="424" cy="384" r="2.4" opacity="0.9"/>
+      <circle cx="458" cy="378" r="2" opacity="0.8"/>
+      <circle cx="442" cy="362" r="2" opacity="0.7"/>
+    </g>
+    <!-- candles on the mantel -->
+    <g>
+      <circle cx="318" cy="262" r="24" fill="url(#goldGlow)"/>
+      <rect x="312" y="248" width="13" height="38" rx="3" fill="#FFF3E0"/>
+      <path d="M318.5 246 q -7 -9 0 -18 q 7 9 0 18 Z" fill="#FFC24D"/>
+      <path d="M318.5 242 q -3 -5 0 -10 q 3 5 0 10 Z" fill="#FFF6CC"/>
+    </g>
+    <g>
+      <circle cx="562" cy="258" r="24" fill="url(#goldGlow)"/>
+      <rect x="556" y="244" width="13" height="42" rx="3" fill="#FFF3E0"/>
+      <path d="M562.5 242 q -7 -9 0 -18 q 7 9 0 18 Z" fill="#FFC24D"/>
+      <path d="M562.5 238 q -3 -5 0 -10 q 3 5 0 10 Z" fill="#FFF6CC"/>
+    </g>
+    <!-- stockings -->
+    <g transform="translate(334,306)">
+      <path d="M-14 0 H14 V34 Q14 44 26 46 Q40 48 40 58 Q40 66 28 64 Q4 60 -8 46 Q-14 38 -14 28 Z" fill="url(#stockRed)"/>
+      <rect x="-17" y="-6" width="34" height="13" rx="5" fill="#FFFFFF"/>
+      <rect x="-14" y="12" width="28" height="5" fill="#F5C542" opacity="0.9"/>
+      <circle cx="0" cy="0" r="4" fill="#F5C542"/>
+    </g>
+    <g transform="translate(546,306) scale(-1,1)">
+      <path d="M-14 0 H14 V34 Q14 44 26 46 Q40 48 40 58 Q40 66 28 64 Q4 60 -8 46 Q-14 38 -14 28 Z" fill="url(#stockGreen)"/>
+      <rect x="-17" y="-6" width="34" height="13" rx="5" fill="#FFFFFF"/>
+      <rect x="-14" y="12" width="28" height="5" fill="#F5C542" opacity="0.9"/>
+      <circle cx="0" cy="0" r="4" fill="#F5C542"/>
+    </g>
+  </g>
+
+  <!-- Rug -->
+  <g>
+    <ellipse cx="390" cy="552" rx="290" ry="40" fill="#8E1B1B"/>
+    <ellipse cx="390" cy="552" rx="262" ry="34" fill="#C62828"/>
+    <ellipse cx="390" cy="552" rx="236" ry="29" fill="none" stroke="#F5C542" stroke-width="3" opacity="0.9"/>
+    <ellipse cx="390" cy="552" rx="210" ry="24" fill="#8E1B1B"/>
+    <ellipse cx="390" cy="552" rx="180" ry="19" fill="none" stroke="#F5C542" stroke-width="2" stroke-dasharray="6 8" opacity="0.85"/>
+  </g>
+
+  <!-- Christmas tree -->
+  <ellipse cx="680" cy="330" rx="180" ry="200" fill="url(#goldGlow)" opacity="0.4"/>
+  <g>
+    <rect x="667" y="462" width="26" height="38" fill="#4A2E1A"/>
+    <!-- planter -->
+    <path d="M642 510 H718 L708 552 H652 Z" fill="url(#potGrad)"/>
+    <rect x="634" y="498" width="92" height="15" rx="5" fill="#8E1B1B"/>
+    <rect x="634" y="498" width="92" height="5" rx="2" fill="#C62828"/>
+    <!-- tiers -->
+    <path d="M680 330 L786 462 Q680 490 574 462 Z" fill="url(#treeA)"/>
+    <path d="M680 232 L764 382 Q680 408 596 382 Z" fill="url(#treeB)"/>
+    <path d="M680 132 L744 300 Q680 324 616 300 Z" fill="url(#treeC)"/>
+    <!-- snow dusting -->
+    <path d="M596 462 Q680 488 764 462" stroke="#FFFFFF" stroke-width="4" fill="none" opacity="0.45" stroke-linecap="round"/>
+    <path d="M612 380 Q680 402 748 380" stroke="#FFFFFF" stroke-width="3.4" fill="none" opacity="0.4" stroke-linecap="round"/>
+    <path d="M630 298 Q680 318 730 298" stroke="#FFFFFF" stroke-width="3" fill="none" opacity="0.35" stroke-linecap="round"/>
+    <!-- fairy light garlands -->
+    <path d="M596 436 Q680 476 764 436" stroke="#FFE9A8" stroke-width="6" fill="none" stroke-linecap="round" stroke-dasharray="0.1 24" opacity="0.95"/>
+    <path d="M614 358 Q680 392 746 358" stroke="#FFD36B" stroke-width="5.4" fill="none" stroke-linecap="round" stroke-dasharray="0.1 21" opacity="0.9"/>
+    <path d="M636 282 Q680 306 724 282" stroke="#FFE9A8" stroke-width="5" fill="none" stroke-linecap="round" stroke-dasharray="0.1 19" opacity="0.9"/>
+    <path d="M604 456 Q680 494 756 456" stroke="#FFD36B" stroke-width="5" fill="none" stroke-linecap="round" stroke-dasharray="0.1 28" opacity="0.85"/>
+    <!-- baubles -->
+    <g>
+      <circle cx="622" cy="430" r="9" fill="#C62828"/><circle cx="619" cy="427" r="3" fill="#FFD9D9" opacity="0.7"/>
+      <circle cx="744" cy="420" r="9" fill="#F5C542"/><circle cx="741" cy="417" r="3" fill="#FFF8E1" opacity="0.8"/>
+      <circle cx="680" cy="450" r="9" fill="#C62828"/><circle cx="677" cy="447" r="3" fill="#FFD9D9" opacity="0.7"/>
+      <circle cx="640" cy="360" r="8" fill="#F5C542"/><circle cx="637" cy="357" r="2.6" fill="#FFF8E1" opacity="0.8"/>
+      <circle cx="720" cy="350" r="8" fill="#C62828"/><circle cx="717" cy="347" r="2.6" fill="#FFD9D9" opacity="0.7"/>
+      <circle cx="680" cy="374" r="8" fill="#F5C542"/><circle cx="677" cy="371" r="2.6" fill="#FFF8E1" opacity="0.8"/>
+      <circle cx="658" cy="286" r="7" fill="#C62828"/><circle cx="655" cy="283" r="2.4" fill="#FFD9D9" opacity="0.7"/>
+      <circle cx="704" cy="280" r="7" fill="#F5C542"/><circle cx="701" cy="277" r="2.4" fill="#FFF8E1" opacity="0.8"/>
+      <circle cx="680" cy="244" r="7" fill="#C62828"/>
+    </g>
+    <!-- star -->
+    <circle cx="680" cy="116" r="48" fill="url(#goldGlow)"/>
+    <path d="M680 78 L691 106 L721 109 L698 128 L705 158 L680 142 L655 158 L662 128 L639 109 L669 106 Z" fill="#F5C542"/>
+    <path d="M680 78 L691 106 L721 109 L698 128 L705 158 L680 142 Z" fill="#FFE9A8" opacity="0.55"/>
+  </g>
+
+  <!-- Gifts on the floor by the tree -->
+  <g transform="translate(582,498)">
+    <ellipse cx="33" cy="52" rx="38" ry="8" fill="#4A2A12" opacity="0.35"/>
+    <rect width="66" height="48" rx="5" fill="#C62828"/>
+    <rect x="27" width="12" height="48" fill="#F5C542"/>
+    <rect y="18" width="66" height="12" fill="#F5C542"/>
+    <ellipse cx="23" cy="-4" rx="12" ry="7" fill="#F5C542" transform="rotate(-24 23 -4)"/>
+    <ellipse cx="43" cy="-4" rx="12" ry="7" fill="#F5C542" transform="rotate(24 43 -4)"/>
+    <circle cx="33" cy="0" r="5" fill="#FFE9A8"/>
+  </g>
+  <g transform="translate(704,506)">
+    <ellipse cx="30" cy="44" rx="34" ry="7" fill="#4A2A12" opacity="0.35"/>
+    <rect width="60" height="42" rx="5" fill="#1E6B3C"/>
+    <rect x="24" width="12" height="42" fill="#F5C542"/>
+    <rect y="16" width="60" height="11" fill="#F5C542"/>
+    <ellipse cx="21" cy="-4" rx="11" ry="6" fill="#F5C542" transform="rotate(-24 21 -4)"/>
+    <ellipse cx="39" cy="-4" rx="11" ry="6" fill="#F5C542" transform="rotate(24 39 -4)"/>
+    <circle cx="30" cy="0" r="5" fill="#FFE9A8"/>
+  </g>
+  <g transform="translate(648,520)">
+    <ellipse cx="23" cy="32" rx="26" ry="6" fill="#4A2A12" opacity="0.35"/>
+    <rect width="46" height="32" rx="5" fill="#102A4C"/>
+    <rect x="18" width="10" height="32" fill="#F5C542"/>
+    <rect y="12" width="46" height="9" fill="#F5C542"/>
+  </g>
+
+  <!-- String lights across the ceiling -->
+  <path d="M0 34 Q 200 100 400 44 Q 600 100 800 34" stroke="#14532D" stroke-width="4" fill="none"/>
+  <g>
+    <circle cx="100" cy="59" r="17" fill="#FF5252" opacity="0.18"/>
+    <circle cx="100" cy="59" r="6.5" fill="#FF5252"/>
+    <circle cx="98" cy="57" r="2" fill="#FFD9D9" opacity="0.8"/>
+    <circle cx="200" cy="70" r="17" fill="#FFD54F" opacity="0.2"/>
+    <circle cx="200" cy="70" r="6.5" fill="#FFD54F"/>
+    <circle cx="198" cy="68" r="2" fill="#FFF8E1" opacity="0.8"/>
+    <circle cx="300" cy="64" r="17" fill="#69F0AE" opacity="0.18"/>
+    <circle cx="300" cy="64" r="6.5" fill="#69F0AE"/>
+    <circle cx="298" cy="62" r="2" fill="#FFFFFF" opacity="0.75"/>
+    <circle cx="400" cy="44" r="17" fill="#FFD54F" opacity="0.2"/>
+    <circle cx="400" cy="44" r="6.5" fill="#FFD54F"/>
+    <circle cx="398" cy="42" r="2" fill="#FFF8E1" opacity="0.8"/>
+    <circle cx="500" cy="64" r="17" fill="#FF5252" opacity="0.18"/>
+    <circle cx="500" cy="64" r="6.5" fill="#FF5252"/>
+    <circle cx="498" cy="62" r="2" fill="#FFD9D9" opacity="0.8"/>
+    <circle cx="600" cy="70" r="17" fill="#FFD54F" opacity="0.2"/>
+    <circle cx="600" cy="70" r="6.5" fill="#FFD54F"/>
+    <circle cx="598" cy="68" r="2" fill="#FFF8E1" opacity="0.8"/>
+    <circle cx="700" cy="59" r="17" fill="#69F0AE" opacity="0.18"/>
+    <circle cx="700" cy="59" r="6.5" fill="#69F0AE"/>
+    <circle cx="698" cy="57" r="2" fill="#FFFFFF" opacity="0.75"/>
+  </g>
+
+  <!-- Warm vignette -->
+  <rect width="800" height="600" fill="url(#vignette)"/>
+</svg>

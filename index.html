@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Christmas Wonderland 2026 - A festive single-page Christmas celebration website by the Marvex Software Solutions Intern Team.">
+  <title>Christmas Wonderland 2026 | Marvex Software Solutions</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@400;700&family=Poppins:wght@300;400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+  <!-- Project Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ============ BACK TO TOP BUTTON ============ -->
+  <button id="backToTop" class="back-to-top" aria-label="Back to top" title="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- ============ TOAST NOTIFICATION ============ -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <!-- ============ NAVBAR ============ -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand">
+        <i class="fas fa-tree"></i>
+        <span>Christmas <b>Wonderland</b></span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <nav class="nav-menu" id="navMenu" aria-label="Main navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#countdown" class="nav-link">Countdown</a>
+        <a href="#gallery" class="nav-link">Gallery</a>
+        <a href="#wishes" class="nav-link">Wishes</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ============ 01. HERO SECTION ============ -->
+  <section class="hero" id="home">
+    <!-- Animated Christmas lights -->
+    <div class="light-string" aria-hidden="true">
+      <span></span><span></span><span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span><span></span><span></span>
+    </div>
+
+    <!-- Snowfall container (populated by JavaScript) -->
+    <div class="snowfall" id="snowfall" aria-hidden="true"></div>
+
+    <div class="hero-content container">
+      <p class="hero-kicker">25 &bull; December &bull; 2026</p>
+      <h1 class="hero-title">Merry Christmas<br>&amp; Happy New Year!</h1>
+      <p class="hero-greeting">
+        May your days be filled with love, laughter and warm holiday cheer.
+        Welcome to our little corner of festive magic &mdash; light a candle,
+        grab some cocoa and stay a while.
+      </p>
+      <a href="#about" class="btn btn-gold btn-explore">
+        Explore <i class="fas fa-chevron-down"></i>
+      </a>
+    </div>
+
+    <div class="hero-scroll-hint" aria-hidden="true">
+      <span class="mouse"><span class="wheel"></span></span>
+    </div>
+  </section>
+
+  <main>
+    <!-- ============ 02. ABOUT CHRISTMAS ============ -->
+    <section class="section about" id="about">
+      <div class="container grid-2">
+        <div class="about-media reveal">
+          <img src="images/about.svg" alt="Illustration of a cozy Christmas evening with a decorated tree, gifts and warm lights" loading="lazy">
+          <div class="about-badge">
+            <i class="fas fa-heart"></i>
+            <span>Love &amp; Kindness</span>
+          </div>
+        </div>
+
+        <div class="about-text reveal">
+          <p class="section-tag">02. About Christmas</p>
+          <h2 class="section-title">A Season of <span>Love, Peace &amp; Giving</span></h2>
+          <p>
+            Christmas is the celebration of hope, togetherness and new beginnings.
+            It is a time when families gather, friends reconnect and even strangers
+            share a smile. Beyond the lights and decorations, the true spirit of
+            Christmas lives in the little acts of kindness we offer one another.
+          </p>
+          <p>
+            This season reminds us to be <strong>generous</strong> with what we have,
+            <strong>peaceful</strong> with our hearts, and <strong>sharing</strong> with
+            those in need. Whether it is a warm meal, a helping hand or simply the gift
+            of your time &mdash; every gesture makes the world a little brighter.
+          </p>
+
+          <ul class="about-values">
+            <li><i class="fas fa-heart"></i> Love</li>
+            <li><i class="fas fa-hand-holding-heart"></i> Kindness</li>
+            <li><i class="fas fa-dove"></i> Peace</li>
+            <li><i class="fas fa-gift"></i> Generosity</li>
+            <li><i class="fas fa-share-nodes"></i> Sharing</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 03. CHRISTMAS COUNTDOWN ============ -->
+    <section class="section countdown" id="countdown">
+      <div class="snowfall snowfall--subtle" id="snowfallCountdown" aria-hidden="true"></div>
+      <div class="container">
+        <div class="countdown-head reveal">
+          <p class="section-tag section-tag--light">03. Christmas Countdown</p>
+          <h2 class="section-title section-title--light">Counting Down to <span>Christmas Day 2026</span></h2>
+          <p class="countdown-sub">The magic begins when the clock strikes midnight on 25 December 2026.</p>
+        </div>
+
+        <div class="countdown-grid reveal" id="countdownGrid">
+          <div class="countdown-card">
+            <span class="countdown-value" id="days">00</span>
+            <span class="countdown-label">Days</span>
+          </div>
+          <div class="countdown-card">
+            <span class="countdown-value" id="hours">00</span>
+            <span class="countdown-label">Hours</span>
+          </div>
+          <div class="countdown-card">
+            <span class="countdown-value" id="minutes">00</span>
+            <span class="countdown-label">Minutes</span>
+          </div>
+          <div class="countdown-card">
+            <span class="countdown-value" id="seconds">00</span>
+            <span class="countdown-label">Seconds</span>
+          </div>
+        </div>
+
+        <div class="christmas-greeting reveal" id="christmasGreeting" hidden>
+          <i class="fas fa-gift"></i>
+          <h3>Merry Christmas 2026!</h3>
+          <p>The wait is over &mdash; the most wonderful day of the year is here. Enjoy every magical moment!</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 04. CHRISTMAS GALLERY ============ -->
+    <section class="section gallery" id="gallery">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-tag">04. Christmas Gallery</p>
+          <h2 class="section-title">Festive <span>Moments &amp; Memories</span></h2>
+          <p class="section-sub">Christmas trees, Santa, gifts, snowmen and sparkling decorations &mdash; hover or tap an image to view it larger.</p>
+        </div>
+
+        <div class="gallery-grid reveal">
+          <figure class="gallery-item" tabindex="0" data-title="Christmas Tree">
+            <img src="images/gallery/christmas-tree.svg" alt="Decorated Christmas tree with a golden star" loading="lazy">
+            <figcaption><i class="fas fa-magnifying-glass-plus"></i><span>Christmas Tree</span></figcaption>
+          </figure>
+
+          <figure class="gallery-item" tabindex="0" data-title="Santa Claus">
+            <img src="images/gallery/santa-claus.svg" alt="Santa Claus waving with a sack of gifts" loading="lazy">
+            <figcaption><i class="fas fa-magnifying-glass-plus"></i><span>Santa Claus</span></figcaption>
+          </figure>
+
+          <figure class="gallery-item" tabindex="0" data-title="Gift Boxes">
+            <img src="images/gallery/gifts.svg" alt="Stack of wrapped Christmas gift boxes" loading="lazy">
+            <figcaption><i class="fas fa-magnifying-glass-plus"></i><span>Gift Boxes</span></figcaption>
+          </figure>
+
+          <figure class="gallery-item" tabindex="0" data-title="Snowman">
+            <img src="images/gallery/snowman.svg" alt="Friendly snowman wearing a red scarf and hat" loading="lazy">
+            <figcaption><i class="fas fa-magnifying-glass-plus"></i><span>Snowman</span></figcaption>
+          </figure>
+
+          <figure class="gallery-item" tabindex="0" data-title="Festive Lights">
+            <img src="images/gallery/christmas-lights.svg" alt="Strings of glowing Christmas lights" loading="lazy">
+            <figcaption><i class="fas fa-magnifying-glass-plus"></i><span>Festive Lights</span></figcaption>
+          </figure>
+
+          <figure class="gallery-item" tabindex="0" data-title="Christmas Wreath">
+            <img src="images/gallery/wreath.svg" alt="Christmas wreath with a red bow" loading="lazy">
+            <figcaption><i class="fas fa-magnifying-glass-plus"></i><span>Christmas Wreath</span></figcaption>
+          </figure>
+
+          <figure class="gallery-item" tabindex="0" data-title="Candy Cane">
+            <img src="images/gallery/candy-cane.svg" alt="Red and white striped candy cane" loading="lazy">
+            <figcaption><i class="fas fa-magnifying-glass-plus"></i><span>Candy Cane</span></figcaption>
+          </figure>
+
+          <figure class="gallery-item" tabindex="0" data-title="Reindeer">
+            <img src="images/gallery/reindeer.svg" alt="Cute reindeer with a red nose" loading="lazy">
+            <figcaption><i class="fas fa-magnifying-glass-plus"></i><span>Reindeer</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lightbox modal -->
+    <div class="lightbox" id="lightbox" hidden>
+      <button class="lightbox-close" id="lightboxClose" aria-label="Close image view">&times;</button>
+      <figure class="lightbox-figure">
+        <img id="lightboxImg" src="" alt="">
+        <figcaption id="lightboxCaption"></figcaption>
+      </figure>
+    </div>
+
+    <!-- ============ 05. CHRISTMAS WISHES ============ -->
+    <section class="section wishes" id="wishes">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-tag section-tag--light">05. Christmas Wishes</p>
+          <h2 class="section-title section-title--light">Send a Little <span>Christmas Magic</span></h2>
+          <p class="section-sub section-sub--light">Click the button to unwrap a random festive wish, then share it with someone you love.</p>
+        </div>
+
+        <div class="wish-card reveal">
+          <div class="wish-ornament" aria-hidden="true"><i class="fas fa-snowflake"></i></div>
+          <p class="wish-text" id="wishText">Click the button below to receive your Christmas wish!</p>
+          <div class="wish-actions">
+            <button class="btn btn-red" id="wishBtn">
+              <i class="fas fa-wand-magic-sparkles"></i> Show a Wish
+            </button>
+            <button class="btn btn-outline" id="shareBtn">
+              <i class="fas fa-share-nodes"></i> Share
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ 06. FOOTER ============ -->
+  <footer class="footer" id="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="brand">
+          <i class="fas fa-tree"></i>
+          <span>Christmas <b>Wonderland</b></span>
+        </a>
+        <p>A joyful festive experience crafted to celebrate the magic of Christmas Day 2026.</p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <a href="#about">About Christmas</a>
+        <a href="#countdown">Countdown</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#wishes">Wishes</a>
+      </div>
+
+      <div class="footer-social">
+        <h4>Follow Us</h4>
+        <div class="social-icons">
+          <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="X / Twitter"><i class="fab fa-x-twitter"></i></a>
+          <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+        </div>
+        <p class="footer-branding">Marvex Software Solutions</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; 2026 Marvex Software Solutions. All rights reserved.</p>
+        <p class="footer-credit"><i class="fas fa-heart"></i> Designed with love by our Intern Team</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Script -->
+  <script src="js/script.js"></script>
+</body>
+</html>

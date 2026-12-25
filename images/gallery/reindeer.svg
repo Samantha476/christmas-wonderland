@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Christmas Wonderland 2026 — gallery: reindeer with a glowing nose on a snowy night (original artwork) -->
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0A1530"/>
+      <stop offset="0.5" stop-color="#1B365C"/>
+      <stop offset="0.82" stop-color="#35597F"/>
+      <stop offset="1" stop-color="#4E7396"/>
+    </linearGradient>
+    <radialGradient id="horizon" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFD08A" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#FFD08A" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="moonBody" cx="0.4" cy="0.35" r="0.8">
+      <stop offset="0" stop-color="#FFF8E0"/>
+      <stop offset="1" stop-color="#EFCE80"/>
+    </radialGradient>
+    <linearGradient id="deerBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#BC8457"/>
+      <stop offset="0.6" stop-color="#94623A"/>
+      <stop offset="1" stop-color="#6E4426"/>
+    </linearGradient>
+    <linearGradient id="deerHead" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0" stop-color="#C48E60"/>
+      <stop offset="1" stop-color="#865532"/>
+    </linearGradient>
+    <linearGradient id="muzzleG" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ECCBA5"/>
+      <stop offset="1" stop-color="#C6966A"/>
+    </linearGradient>
+    <linearGradient id="antlerG" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#A97F50"/>
+      <stop offset="1" stop-color="#E8C68F"/>
+    </linearGradient>
+    <radialGradient id="noseGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FF7A7A" stop-opacity="0.75"/>
+      <stop offset="0.45" stop-color="#FF4D4D" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#FF4D4D" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="snowG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#BCD2EB"/>
+    </linearGradient>
+    <radialGradient id="vignette" cx="0.5" cy="0.45" r="0.75">
+      <stop offset="0.55" stop-color="#020810" stop-opacity="0"/>
+      <stop offset="1" stop-color="#020810" stop-opacity="0.55"/>
+    </radialGradient>
+    <filter id="blur" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+  </defs>
+
+  <rect width="400" height="400" fill="url(#sky)"/>
+  <ellipse cx="200" cy="320" rx="290" ry="100" fill="url(#horizon)"/>
+
+  <!-- Moon & stars -->
+  <circle cx="322" cy="72" r="54" fill="#FFF4C8" opacity="0.18" filter="url(#blur)"/>
+  <circle cx="322" cy="72" r="23" fill="url(#moonBody)"/>
+  <circle cx="315" cy="66" r="4" fill="#D9B86A" opacity="0.35"/>
+  <circle cx="329" cy="79" r="3" fill="#D9B86A" opacity="0.3"/>
+  <circle cx="327" cy="62" r="2" fill="#D9B86A" opacity="0.3"/>
+  <g fill="#FFFFFF">
+    <circle cx="36" cy="44" r="2" opacity="0.85"/><circle cx="92" cy="80" r="1.5" opacity="0.6"/>
+    <circle cx="150" cy="38" r="1.8" opacity="0.7"/><circle cx="214" cy="58" r="1.5" opacity="0.6"/>
+    <circle cx="262" cy="30" r="1.8" opacity="0.7"/><circle cx="372" cy="128" r="1.8" opacity="0.7"/>
+    <circle cx="54" cy="132" r="1.5" opacity="0.55"/><circle cx="112" cy="168" r="1.3" opacity="0.5"/>
+    <path d="M70 86 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3 Z" opacity="0.8"/>
+    <path d="M270 110 l2.6 7 7 2.6 -7 2.6 -2.6 7 -2.6 -7 -7 -2.6 7 -2.6 Z" opacity="0.75"/>
+    <path d="M366 38 l2.4 6.6 6.6 2.4 -6.6 2.4 -2.4 6.6 -2.4 -6.6 -6.6 -2.4 6.6 -2.4 Z" opacity="0.8"/>
+  </g>
+
+  <!-- Distant hills & pines -->
+  <path d="M0 300 C 60 280 130 292 200 282 C 270 272 330 292 400 280 V400 H0 Z" fill="#22405F"/>
+  <path d="M0 314 C 90 298 160 314 240 302 C 310 292 360 306 400 298 V400 H0 Z" fill="#2B5176"/>
+  <g>
+    <path d="M30 242 L 58 304 H 2 Z" fill="#0F2A20"/>
+    <path d="M30 242 L 41 264 H 19 Z" fill="#E8F1FB" opacity="0.85"/>
+    <path d="M64 268 L 84 308 H 44 Z" fill="#0C241C"/>
+    <path d="M372 238 L 398 300 H 346 Z" fill="#0F2A20"/>
+    <path d="M372 238 L 383 260 H 361 Z" fill="#E8F1FB" opacity="0.85"/>
+    <path d="M336 270 L 354 308 H 318 Z" fill="#0C241C"/>
+  </g>
+
+  <!-- Snow field -->
+  <path d="M0 326 C 90 306 170 326 250 316 C 320 308 365 318 400 312 V400 H0 Z" fill="url(#snowG)"/>
+
+  <!-- Reindeer shadow -->
+  <ellipse cx="220" cy="344" rx="110" ry="12" fill="#08182C" opacity="0.4"/>
+
+  <!-- Antlers -->
+  <g stroke="url(#antlerG)" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M140 136 C 132 116, 134 96, 146 74"/>
+    <path d="M138 116 C 122 104, 112 90, 110 72"/>
+    <path d="M142 98 C 152 92, 162 86, 168 74"/>
+    <path d="M146 82 C 138 70, 136 60, 140 48"/>
+    <path d="M158 134 C 170 116, 184 104, 202 98"/>
+    <path d="M178 112 C 178 98, 184 86, 196 78"/>
+    <path d="M190 104 C 200 106, 210 102, 218 94"/>
+  </g>
+  <g fill="#FFE9C4" opacity="0.75">
+    <circle cx="146" cy="74" r="2.6"/><circle cx="110" cy="72" r="2.6"/>
+    <circle cx="168" cy="74" r="2.6"/><circle cx="140" cy="48" r="2.6"/>
+    <circle cx="202" cy="98" r="2.6"/><circle cx="196" cy="78" r="2.6"/>
+    <circle cx="218" cy="94" r="2.6"/>
+  </g>
+
+  <!-- Legs -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M286 280 L 292 334" stroke="#6E4A2A" stroke-width="11"/>
+    <path d="M174 280 L 168 334" stroke="#6E4A2A" stroke-width="11"/>
+    <path d="M262 282 L 270 338" stroke="#8B5E34" stroke-width="13"/>
+    <path d="M148 282 L 140 338" stroke="#8B5E34" stroke-width="13"/>
+  </g>
+  <g fill="#2B1A12">
+    <ellipse cx="292" cy="336" rx="8" ry="5"/>
+    <ellipse cx="168" cy="336" rx="8" ry="5"/>
+    <ellipse cx="270" cy="340" rx="8.5" ry="5.5"/>
+    <ellipse cx="140" cy="340" rx="8.5" ry="5.5"/>
+  </g>
+
+  <!-- Tail -->
+  <path d="M302 234 C 322 226, 336 240, 328 256 C 320 268, 304 262, 300 248 Z" fill="#8B5E34"/>
+  <path d="M314 238 C 326 236, 332 246, 326 256 C 320 262, 312 256, 310 248 Z" fill="#F5E6D3"/>
+
+  <!-- Body -->
+  <path d="M128 250 C 134 216, 178 200, 224 202 C 270 204, 306 222, 308 254 C 310 280, 290 294, 260 292 C 220 290, 178 294, 152 288 C 130 282, 124 264, 128 250 Z" fill="url(#deerBody)"/>
+  <path d="M148 274 C 186 288 246 290 296 276 C 282 292 222 298 176 294 C 158 292 148 284 148 274 Z" fill="#F0D6B8" opacity="0.85"/>
+  <path d="M140 226 C 180 206 248 206 292 226" stroke="#D9A777" stroke-width="5" fill="none" stroke-linecap="round" opacity="0.5"/>
+
+  <!-- Neck -->
+  <path d="M132 248 C 124 218, 116 194, 122 166 L 168 172 C 168 196, 178 222, 196 248 Z" fill="url(#deerBody)"/>
+  <path d="M150 172 C 158 194, 168 216, 180 238" stroke="#6E4A2A" stroke-width="6" fill="none" stroke-linecap="round" opacity="0.6"/>
+
+  <!-- Ear -->
+  <path d="M152 142 C 168 122, 194 116, 206 126 C 198 144, 172 156, 156 152 Z" fill="url(#deerHead)"/>
+  <path d="M164 141 C 176 128, 190 124, 197 128 C 190 139, 176 147, 166 146 Z" fill="#E7C9A5" opacity="0.85"/>
+
+  <!-- Head -->
+  <path d="M112 170 C 104 152, 114 134, 136 130 C 158 126, 174 142, 172 160 C 170 178, 152 190, 132 188 C 122 186, 116 180, 112 170 Z" fill="url(#deerHead)"/>
+
+  <!-- Muzzle -->
+  <path d="M118 170 C 98 174, 80 184, 80 196 C 80 208, 98 210, 114 202 C 126 196, 130 186, 128 176 Z" fill="url(#muzzleG)"/>
+  <ellipse cx="96" cy="190" rx="2.6" ry="4" fill="#8A5A34" opacity="0.55" transform="rotate(22 96 190)"/>
+
+  <!-- Cheek, eye, brow -->
+  <ellipse cx="148" cy="175" rx="9" ry="5.5" fill="#E08A6A" opacity="0.45"/>
+  <circle cx="134" cy="156" r="5" fill="#22160F"/>
+  <circle cx="132.4" cy="154.4" r="1.8" fill="#FFFFFF"/>
+  <path d="M126 147 Q 134 143 142 147" stroke="#6E4A2A" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.7"/>
+
+  <!-- Mouth -->
+  <path d="M88 204 Q 98 211 110 204" stroke="#7A4E2B" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+
+  <!-- Glowing red nose -->
+  <circle cx="84" cy="196" r="30" fill="url(#noseGlow)"/>
+  <circle cx="84" cy="196" r="8.5" fill="#FF4D4D"/>
+  <circle cx="81.5" cy="193.5" r="2.6" fill="#FFD9D9" opacity="0.85"/>
+
+  <!-- Cozy scarf -->
+  <path d="M124 184 C 140 196, 162 196, 178 184 L 176 200 C 164 212, 140 212, 124 200 Z" fill="#C62828"/>
+  <path d="M126 190 C 142 202, 160 202, 176 190" stroke="#F5C542" stroke-width="3" fill="none" opacity="0.85"/>
+  <path d="M126 196 C 142 208, 160 208, 174 196" stroke="#F5C542" stroke-width="2" fill="none" opacity="0.7"/>
+  <path d="M144 204 L 160 206 L 166 244 L 150 240 Z" fill="#C62828"/>
+  <path d="M148 218 L 161 220" stroke="#F5C542" stroke-width="2.6" opacity="0.85"/>
+  <path d="M153 231 L 164 233" stroke="#F5C542" stroke-width="2.6" opacity="0.85"/>
+  <g stroke="#C62828" stroke-width="3" stroke-linecap="round">
+    <path d="M152 243 L 151 253"/><path d="M158 245 L 158 255"/><path d="M164 244 L 165 254"/>
+  </g>
+
+  <!-- Foreground snow drifts -->
+  <path d="M0 344 C 100 330 200 352 300 342 C 350 338 380 344 400 340 V400 H0 Z" fill="#FFFFFF"/>
+  <path d="M0 372 C 140 360 260 380 400 368 V400 H0 Z" fill="#F1F7FE"/>
+  <path d="M0 344 C 100 330 200 352 300 342 C 350 338 380 344 400 340" stroke="#C7DAF0" stroke-width="2.5" fill="none" opacity="0.7"/>
+
+  <!-- Falling snow -->
+  <g fill="#FFFFFF">
+    <circle cx="48" cy="108" r="3" opacity="0.85"/><circle cx="118" cy="62" r="2.4" opacity="0.7"/>
+    <circle cx="236" cy="88" r="2.8" opacity="0.8"/><circle cx="300" cy="146" r="3" opacity="0.8"/>
+    <circle cx="34" cy="206" r="2.4" opacity="0.65"/><circle cx="360" cy="226" r="2.8" opacity="0.7"/>
+    <circle cx="342" cy="308" r="2.4" opacity="0.65"/><circle cx="58" cy="318" r="2.6" opacity="0.7"/>
+    <circle cx="272" cy="156" r="2.2" opacity="0.65"/><circle cx="170" cy="104" r="2" opacity="0.6"/>
+    <circle cx="84" cy="238" r="2.2" opacity="0.55"/><circle cx="378" cy="176" r="2.2" opacity="0.6"/>
+    <circle cx="24" cy="280" r="2.2" opacity="0.6"/><circle cx="330" cy="190" r="2" opacity="0.55"/>
+  </g>
+  <g fill="#FFFFFF" opacity="0.95">
+    <path d="M286 44 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3 Z"/>
+    <path d="M34 330 l2.4 6.6 6.6 2.4 -6.6 2.4 -2.4 6.6 -2.4 -6.6 -6.6 -2.4 6.6 -2.4 Z" opacity="0.85"/>
+    <path d="M376 268 l2.2 6 6 2.2 -6 2.2 -2.2 6 -2.2 -6 -6 -2.2 6 -2.2 Z" opacity="0.8"/>
+  </g>
+
+  <rect width="400" height="400" fill="url(#vignette)"/>
+</svg>

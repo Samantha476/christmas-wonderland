@@ -1,0 +1,174 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Christmas Wonderland 2026 — gallery: Santa Claus portrait (original artwork) -->
+  <defs>
+    <radialGradient id="bg" cx="0.5" cy="0.38" r="0.78">
+      <stop offset="0" stop-color="#7E1717"/>
+      <stop offset="0.55" stop-color="#45100F"/>
+      <stop offset="1" stop-color="#20070A"/>
+    </radialGradient>
+    <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFE9A8" stop-opacity="0.55"/>
+      <stop offset="0.55" stop-color="#F5C542" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#F5C542" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hatG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E53935"/>
+      <stop offset="1" stop-color="#A3161A"/>
+    </linearGradient>
+    <radialGradient id="skinG" cx="0.4" cy="0.35" r="0.8">
+      <stop offset="0" stop-color="#FBDCC0"/>
+      <stop offset="0.65" stop-color="#F2BC96"/>
+      <stop offset="1" stop-color="#DE9B74"/>
+    </radialGradient>
+    <linearGradient id="beardG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.7" stop-color="#F1F6FC"/>
+      <stop offset="1" stop-color="#D9E6F4"/>
+    </linearGradient>
+    <linearGradient id="furG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#DCE7F4"/>
+    </linearGradient>
+    <linearGradient id="coatG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#D32F2F"/>
+      <stop offset="1" stop-color="#861417"/>
+    </linearGradient>
+    <linearGradient id="goldG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE9A8"/>
+      <stop offset="0.55" stop-color="#F5C542"/>
+      <stop offset="1" stop-color="#D29A1A"/>
+    </linearGradient>
+    <linearGradient id="noseG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F6AE97"/>
+      <stop offset="1" stop-color="#DE7C66"/>
+    </linearGradient>
+    <radialGradient id="vignette" cx="0.5" cy="0.45" r="0.75">
+      <stop offset="0.55" stop-color="#14040A" stop-opacity="0"/>
+      <stop offset="1" stop-color="#14040A" stop-opacity="0.55"/>
+    </radialGradient>
+    <filter id="blur" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+  </defs>
+
+  <rect width="400" height="400" fill="url(#bg)"/>
+
+  <!-- Warm halo -->
+  <circle cx="200" cy="160" r="200" fill="url(#halo)"/>
+
+  <!-- Bokeh -->
+  <g filter="url(#blur)">
+    <circle cx="40" cy="70" r="14" fill="#FFD97A" opacity="0.32"/>
+    <circle cx="356" cy="110" r="16" fill="#FFD97A" opacity="0.26"/>
+    <circle cx="50" cy="300" r="10" fill="#FFD97A" opacity="0.22"/>
+    <circle cx="360" cy="310" r="13" fill="#FF6B6B" opacity="0.22"/>
+    <circle cx="110" cy="42" r="8" fill="#FFFFFF" opacity="0.16"/>
+    <circle cx="320" cy="46" r="9" fill="#FFFFFF" opacity="0.14"/>
+  </g>
+
+  <!-- Coat -->
+  <path d="M64 400 C 62 338, 92 286, 150 264 L 250 264 C 308 286, 338 338, 336 400 Z" fill="url(#coatG)"/>
+  <path d="M250 264 C 308 286, 338 338, 336 400 L 298 400 C 298 342, 282 302, 248 278 Z" fill="#6E1114" opacity="0.45"/>
+  <path d="M86 400 C 86 344, 108 302, 150 280 C 120 312, 110 352, 108 400 Z" fill="#FF6B6B" opacity="0.22"/>
+
+  <!-- White fur trim down the front -->
+  <rect x="183" y="262" width="34" height="138" fill="url(#furG)"/>
+  <rect x="183" y="262" width="5" height="138" fill="#C9D8EA" opacity="0.6"/>
+  <rect x="212" y="262" width="5" height="138" fill="#C9D8EA" opacity="0.45"/>
+
+  <!-- Belt & buckle -->
+  <rect x="70" y="340" width="260" height="34" fill="#1A2027"/>
+  <rect x="70" y="340" width="260" height="5" fill="#3A4654" opacity="0.7"/>
+  <rect x="170" y="333" width="60" height="48" rx="7" fill="url(#goldG)"/>
+  <rect x="170" y="333" width="60" height="48" rx="7" fill="none" stroke="#B8860B" stroke-width="2"/>
+  <rect x="187" y="348" width="26" height="18" rx="3" fill="#1A2027"/>
+  <path d="M178 342 H222" stroke="#FFF6CC" stroke-width="2.5" opacity="0.7" stroke-linecap="round"/>
+
+  <!-- Fur collar -->
+  <ellipse cx="200" cy="270" rx="78" ry="21" fill="url(#furG)"/>
+  <circle cx="136" cy="278" r="13" fill="url(#furG)"/>
+  <circle cx="264" cy="278" r="13" fill="url(#furG)"/>
+
+  <!-- Ears -->
+  <circle cx="132" cy="176" r="14" fill="url(#skinG)"/>
+  <circle cx="268" cy="176" r="14" fill="url(#skinG)"/>
+  <circle cx="132" cy="176" r="7" fill="#D98C6A" opacity="0.55"/>
+  <circle cx="268" cy="176" r="7" fill="#D98C6A" opacity="0.55"/>
+
+  <!-- Head -->
+  <circle cx="200" cy="170" r="68" fill="url(#skinG)"/>
+
+  <!-- Cheeks -->
+  <ellipse cx="156" cy="194" rx="14" ry="9" fill="#F28B82" opacity="0.6"/>
+  <ellipse cx="244" cy="194" rx="14" ry="9" fill="#F28B82" opacity="0.6"/>
+
+  <!-- Eyes & brows -->
+  <path d="M158 148 Q 174 138 192 148" stroke="#FFFFFF" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <path d="M208 148 Q 226 138 242 148" stroke="#FFFFFF" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <ellipse cx="176" cy="166" rx="7" ry="9" fill="#2B1B12"/>
+  <ellipse cx="224" cy="166" rx="7" ry="9" fill="#2B1B12"/>
+  <circle cx="173.5" cy="162.5" r="2.6" fill="#FFFFFF"/>
+  <circle cx="221.5" cy="162.5" r="2.6" fill="#FFFFFF"/>
+
+  <!-- Nose -->
+  <ellipse cx="200" cy="184" rx="13" ry="11" fill="url(#noseG)"/>
+  <ellipse cx="196" cy="180" rx="4" ry="3" fill="#FFD9CC" opacity="0.65"/>
+
+  <!-- Smile -->
+  <path d="M186 220 Q 200 234 214 220" stroke="#7E1616" stroke-width="4" fill="none" stroke-linecap="round"/>
+
+  <!-- Beard -->
+  <path d="M134 180 C 116 236, 138 302, 200 330 C 262 302, 284 236, 266 180 C 250 202, 230 214, 200 214 C 170 214, 150 202, 134 180 Z" fill="url(#beardG)"/>
+  <circle cx="150" cy="248" r="23" fill="url(#beardG)"/>
+  <circle cx="250" cy="248" r="23" fill="url(#beardG)"/>
+  <circle cx="162" cy="288" r="21" fill="url(#beardG)"/>
+  <circle cx="238" cy="288" r="21" fill="url(#beardG)"/>
+  <circle cx="200" cy="318" r="22" fill="url(#beardG)"/>
+  <g stroke="#C4D5E8" stroke-width="2.4" fill="none" stroke-linecap="round" opacity="0.9">
+    <path d="M164 272 q 10 12 22 4"/>
+    <path d="M236 272 q -10 12 -22 4"/>
+    <path d="M186 306 q 14 10 28 0"/>
+    <path d="M172 236 q 6 10 16 6"/>
+    <path d="M228 236 q -6 10 -16 6"/>
+  </g>
+
+  <!-- Mustache -->
+  <path d="M200 208 C 180 190, 144 194, 120 222 C 148 240, 186 234, 200 216 Z" fill="url(#beardG)" stroke="#D3E1F0" stroke-width="1.5"/>
+  <path d="M200 208 C 220 190, 256 194, 280 222 C 252 240, 214 234, 200 216 Z" fill="url(#beardG)" stroke="#D3E1F0" stroke-width="1.5"/>
+  <g stroke="#C4D5E8" stroke-width="2.4" fill="none" stroke-linecap="round" opacity="0.9">
+    <path d="M186 214 q -20 10 -46 2"/>
+    <path d="M214 214 q 20 10 46 2"/>
+    <path d="M192 204 q -14 -4 -26 2"/>
+    <path d="M208 204 q 14 -4 26 2"/>
+  </g>
+
+  <!-- Santa hat -->
+  <path d="M128 132 C 120 92, 146 46, 198 42 C 250 38, 278 78, 272 124 C 236 102, 168 102, 128 132 Z" fill="url(#hatG)"/>
+  <path d="M214 46 C 252 48, 276 84, 272 124 C 262 116, 252 110, 240 106 C 252 86 244 60 222 50 Z" fill="#7A1418" opacity="0.4"/>
+  <path d="M150 82 C 166 60, 202 52, 232 64" stroke="#FF7B7B" stroke-width="5" fill="none" stroke-linecap="round" opacity="0.5"/>
+  <!-- fur band -->
+  <path d="M122 124 C 160 98, 240 98, 278 122 L 276 150 C 240 124, 160 124, 124 148 Z" fill="url(#furG)"/>
+  <path d="M124 148 C 160 126, 240 126, 276 150" stroke="#C9D8EA" stroke-width="2.5" fill="none" opacity="0.7"/>
+  <!-- pompom -->
+  <circle cx="284" cy="112" r="22" fill="url(#furG)"/>
+  <circle cx="299" cy="100" r="10" fill="url(#furG)"/>
+  <circle cx="302" cy="120" r="9" fill="url(#furG)"/>
+  <circle cx="292" cy="133" r="9" fill="url(#furG)"/>
+  <circle cx="279" cy="94" r="9" fill="url(#furG)"/>
+  <circle cx="290" cy="118" r="6" fill="#D3E0EF" opacity="0.6"/>
+
+  <!-- Snowflakes & sparkles -->
+  <g fill="#FFFFFF">
+    <circle cx="36" cy="180" r="3" opacity="0.75"/><circle cx="64" cy="110" r="2.2" opacity="0.6"/>
+    <circle cx="352" cy="62" r="2.6" opacity="0.7"/><circle cx="376" cy="200" r="2.4" opacity="0.6"/>
+    <circle cx="30" cy="250" r="2.2" opacity="0.55"/><circle cx="370" cy="260" r="3" opacity="0.65"/>
+    <circle cx="86" cy="380" r="2.4" opacity="0.5"/><circle cx="330" cy="388" r="2.6" opacity="0.5"/>
+    <circle cx="160" cy="26" r="2.4" opacity="0.6"/><circle cx="268" cy="18" r="2" opacity="0.55"/>
+    <path d="M48 148 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3 Z" opacity="0.8"/>
+    <path d="M350 226 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3 Z" opacity="0.8"/>
+    <path d="M74 352 l2.4 6.6 6.6 2.4 -6.6 2.4 -2.4 6.6 -2.4 -6.6 -6.6 -2.4 6.6 -2.4 Z" opacity="0.7"/>
+    <path d="M326 62 l2.4 6.6 6.6 2.4 -6.6 2.4 -2.4 6.6 -2.4 -6.6 -6.6 -2.4 6.6 -2.4 Z" opacity="0.7"/>
+  </g>
+
+  <rect width="400" height="400" fill="url(#vignette)"/>
+</svg>

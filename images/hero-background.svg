@@ -1,0 +1,326 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice">
+  <!-- Christmas Wonderland 2026 — hero background: moonlit winter wonderland (original artwork) -->
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#07111F"/>
+      <stop offset="0.42" stop-color="#0F2540"/>
+      <stop offset="0.75" stop-color="#1E4166"/>
+      <stop offset="1" stop-color="#2E5887"/>
+    </linearGradient>
+    <linearGradient id="auroraA" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#34D399" stop-opacity="0"/>
+      <stop offset="0.45" stop-color="#34D399" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="auroraB" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#818CF8" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#60A5FA" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#34D399" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="moonGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFF4C8" stop-opacity="0.9"/>
+      <stop offset="0.35" stop-color="#F5C542" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#F5C542" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="moonBody" x1="0" y1="0" x2="0.35" y2="1">
+      <stop offset="0" stop-color="#FFFDF0"/>
+      <stop offset="1" stop-color="#F1D488"/>
+    </linearGradient>
+    <linearGradient id="mtFar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#28496E"/>
+      <stop offset="1" stop-color="#16314F"/>
+    </linearGradient>
+    <linearGradient id="mtNear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#173352"/>
+      <stop offset="1" stop-color="#0E2338"/>
+    </linearGradient>
+    <linearGradient id="snowMid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#DCE9F9"/>
+      <stop offset="1" stop-color="#B9D2EE"/>
+    </linearGradient>
+    <linearGradient id="snowFront" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F7FBFF"/>
+      <stop offset="1" stop-color="#D7E6F7"/>
+    </linearGradient>
+    <linearGradient id="win" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFF0B8"/>
+      <stop offset="1" stop-color="#F5A623"/>
+    </linearGradient>
+    <radialGradient id="winGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFD97A" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#FFD97A" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="goldGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFE9A8" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#F5C542" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="treeA" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0F3B26"/>
+      <stop offset="0.5" stop-color="#1A5C36"/>
+      <stop offset="1" stop-color="#0D3120"/>
+    </linearGradient>
+    <linearGradient id="treeB" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#14532D"/>
+      <stop offset="0.5" stop-color="#237A47"/>
+      <stop offset="1" stop-color="#0F3B26"/>
+    </linearGradient>
+    <linearGradient id="treeC" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1B6A3E"/>
+      <stop offset="0.5" stop-color="#2F9259"/>
+      <stop offset="1" stop-color="#14532D"/>
+    </linearGradient>
+    <linearGradient id="goldStar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFF3B0"/>
+      <stop offset="1" stop-color="#F5C542"/>
+    </linearGradient>
+    <linearGradient id="snowmanG" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.6" stop-color="#E8F1FB"/>
+      <stop offset="1" stop-color="#B7CCE4"/>
+    </linearGradient>
+    <linearGradient id="houseWall" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3A2B29"/>
+      <stop offset="1" stop-color="#1E1720"/>
+    </linearGradient>
+    <radialGradient id="vignette" cx="0.5" cy="0.45" r="0.75">
+      <stop offset="0.55" stop-color="#030A12" stop-opacity="0"/>
+      <stop offset="1" stop-color="#030A12" stop-opacity="0.5"/>
+    </radialGradient>
+    <filter id="blurBig" x="-30%" y="-40%" width="160%" height="180%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    <filter id="blurMed" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="9"/>
+    </filter>
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <g id="pine">
+      <path d="M0 -120 L24 -72 H11 L32 -26 H16 L42 22 H-42 L-16 -26 H-32 L-11 -72 H-24 Z"/>
+    </g>
+  </defs>
+
+  <!-- Night sky -->
+  <rect width="1600" height="900" fill="url(#sky)"/>
+
+  <!-- Aurora ribbons -->
+  <g filter="url(#blurBig)">
+    <path d="M-120 300 C 220 150, 520 330, 820 220 C 1080 120, 1360 240, 1720 150 L1720 30 C 1340 60, 1100 20, 800 70 C 480 120, 240 10, -120 90 Z" fill="url(#auroraA)"/>
+    <path d="M-120 400 C 260 280, 600 430, 940 320 C 1240 224, 1460 330, 1720 270 L1720 150 C 1400 190, 1180 110, 860 190 C 560 260, 260 180, -120 250 Z" fill="url(#auroraB)"/>
+  </g>
+
+  <!-- Stars -->
+  <g fill="#FFFFFF">
+    <circle cx="70" cy="70" r="1.8" opacity="0.9"/><circle cx="150" cy="140" r="1.2" opacity="0.7"/>
+    <circle cx="250" cy="60" r="2" opacity="0.85"/><circle cx="330" cy="120" r="1.3" opacity="0.6"/>
+    <circle cx="420" cy="80" r="1.6" opacity="0.8"/><circle cx="510" cy="40" r="1.2" opacity="0.65"/>
+    <circle cx="600" cy="120" r="1.8" opacity="0.8"/><circle cx="690" cy="70" r="1.2" opacity="0.55"/>
+    <circle cx="760" cy="150" r="1.5" opacity="0.75"/><circle cx="850" cy="60" r="2" opacity="0.9"/>
+    <circle cx="930" cy="130" r="1.2" opacity="0.6"/><circle cx="1010" cy="80" r="1.6" opacity="0.75"/>
+    <circle cx="1075" cy="50" r="1.2" opacity="0.6"/><circle cx="1140" cy="120" r="1.4" opacity="0.7"/>
+    <circle cx="1440" cy="90" r="1.8" opacity="0.85"/><circle cx="1520" cy="150" r="1.2" opacity="0.6"/>
+    <circle cx="1180" cy="330" r="1.3" opacity="0.5"/><circle cx="620" cy="240" r="1.2" opacity="0.5"/>
+    <circle cx="188" cy="260" r="1.4" opacity="0.6"/><circle cx="910" cy="300" r="1.2" opacity="0.45"/>
+    <circle cx="1420" cy="250" r="1.2" opacity="0.55"/><circle cx="440" cy="220" r="1" opacity="0.5"/>
+    <path d="M365 150 l3 9 9 3 -9 3 -3 9 -3 -9 -9 -3 9 -3 Z" opacity="0.9"/>
+    <path d="M1215 90 l4 11 11 4 -11 4 -4 11 -4 -11 -11 -4 11 -4 Z" opacity="0.9"/>
+    <path d="M660 170 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3 Z" opacity="0.75"/>
+    <path d="M1490 70 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3 Z" opacity="0.8"/>
+  </g>
+
+  <!-- Moon -->
+  <circle cx="1290" cy="190" r="250" fill="url(#moonGlow)"/>
+  <circle cx="1290" cy="190" r="72" fill="url(#moonBody)"/>
+  <circle cx="1266" cy="170" r="13" fill="#D9BE6E" opacity="0.35"/>
+  <circle cx="1312" cy="208" r="9" fill="#D9BE6E" opacity="0.3"/>
+  <circle cx="1314" cy="160" r="6" fill="#D9BE6E" opacity="0.3"/>
+  <circle cx="1268" cy="214" r="4.5" fill="#D9BE6E" opacity="0.3"/>
+
+  <!-- Distant mountains -->
+  <path d="M0 560 L130 470 L260 525 L430 425 L580 520 L740 445 L900 535 L1070 470 L1230 540 L1390 465 L1520 525 L1600 495 V900 H0 Z" fill="url(#mtFar)"/>
+  <g fill="#E6F0FC" opacity="0.85">
+    <path d="M430 425 L470 452 L448 447 L434 460 L416 446 L392 452 Z"/>
+    <path d="M740 445 L776 472 L756 465 L742 480 L726 468 L704 474 Z"/>
+    <path d="M1390 465 L1424 490 L1404 484 L1392 498 L1376 486 L1356 492 Z"/>
+    <path d="M130 470 L160 492 L144 487 L132 498 L118 488 L102 494 Z" opacity="0.8"/>
+    <path d="M1070 470 L1098 492 L1082 487 L1072 498 L1058 488 L1042 494 Z" opacity="0.8"/>
+  </g>
+  <path d="M0 640 L180 555 L330 612 L520 535 L700 625 L880 560 L1060 632 L1240 565 L1420 630 L1600 585 V900 H0 Z" fill="url(#mtNear)"/>
+  <g fill="#D7E6F7" opacity="0.55">
+    <path d="M520 535 L552 558 L534 553 L522 566 L508 554 L488 560 Z"/>
+    <path d="M880 560 L910 582 L894 577 L882 590 L868 579 L850 585 Z"/>
+    <path d="M1240 565 L1270 587 L1254 582 L1242 594 L1228 583 L1210 589 Z"/>
+  </g>
+
+  <!-- Pine forest band behind snowfield -->
+  <g>
+    <use href="#pine" transform="translate(40,690) scale(0.9)" fill="#0B231A"/>
+    <use href="#pine" transform="translate(96,700) scale(0.7)" fill="#0D2A1F"/>
+    <use href="#pine" transform="translate(150,690) scale(1.0)" fill="#0A1F16"/>
+    <use href="#pine" transform="translate(300,700) scale(0.75)" fill="#0B231A"/>
+    <use href="#pine" transform="translate(520,700) scale(0.6)" fill="#0D2A1F"/>
+    <use href="#pine" transform="translate(600,690) scale(0.85)" fill="#0A1F16"/>
+    <use href="#pine" transform="translate(668,700) scale(0.65)" fill="#0B231A"/>
+    <use href="#pine" transform="translate(820,700) scale(0.7)" fill="#0D2A1F"/>
+    <use href="#pine" transform="translate(890,690) scale(0.95)" fill="#0A1F16"/>
+    <use href="#pine" transform="translate(1290,700) scale(0.75)" fill="#0B231A"/>
+    <use href="#pine" transform="translate(1350,690) scale(0.9)" fill="#0A1F16"/>
+    <use href="#pine" transform="translate(1520,700) scale(0.8)" fill="#0D2A1F"/>
+    <use href="#pine" transform="translate(1580,690) scale(1.0)" fill="#0A1F16"/>
+  </g>
+
+  <!-- Snowfield (mid) -->
+  <path d="M0 700 C 220 655, 430 712, 650 690 C 880 666, 1100 712, 1320 684 C 1460 668, 1540 680, 1600 690 V900 H0 Z" fill="url(#snowMid)"/>
+
+  <!-- Cozy village (left) -->
+  <ellipse cx="300" cy="660" rx="230" ry="70" fill="#FFD97A" opacity="0.14" filter="url(#blurMed)"/>
+  <g>
+    <!-- House 1 -->
+    <rect x="150" y="610" width="122" height="86" rx="2" fill="url(#houseWall)"/>
+    <path d="M136 614 L211 562 L288 614 Z" fill="#EAF3FC"/>
+    <path d="M136 614 L211 562 L288 614 L288 621 L266 621 L211 580 L156 621 L136 621 Z" fill="#B9D2EE" opacity="0.6"/>
+    <rect x="244" y="548" width="15" height="34" fill="#2A2230"/>
+    <path d="M252 548 q -12 -18 6 -30 q 16 -12 2 -34" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <path d="M252 548 q -8 -14 4 -24 q 12 -12 0 -26" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <rect x="168" y="640" width="26" height="32" rx="2" fill="url(#win)"/>
+    <rect x="228" y="640" width="26" height="32" rx="2" fill="url(#win)"/>
+    <path d="M168 656 h26 M181 640 v32 M228 656 h26 M241 640 v32" stroke="#2B1F14" stroke-width="2"/>
+    <rect x="198" y="658" width="24" height="38" rx="2" fill="#1C1418"/>
+    <circle cx="216" cy="678" r="1.8" fill="#F5C542"/>
+  </g>
+  <g>
+    <!-- House 2 -->
+    <rect x="292" y="636" width="96" height="64" rx="2" fill="#241C26"/>
+    <path d="M280 640 L340 598 L402 640 Z" fill="#E3EEFA"/>
+    <path d="M280 640 L340 598 L402 640 L402 646 L384 646 L340 613 L298 646 L280 646 Z" fill="#AFC9E7" opacity="0.55"/>
+    <rect x="310" y="654" width="20" height="24" rx="2" fill="url(#win)"/>
+    <rect x="350" y="654" width="20" height="24" rx="2" fill="url(#win)"/>
+    <path d="M310 666 h20 M320 654 v24 M350 666 h20 M360 654 v24" stroke="#2B1F14" stroke-width="1.8"/>
+  </g>
+  <g>
+    <!-- House 3 -->
+    <rect x="418" y="650" width="78" height="54" rx="2" fill="#2A2230"/>
+    <path d="M408 654 L457 620 L508 654 Z" fill="#DCE9F9"/>
+    <path d="M408 654 L457 620 L508 654 L508 659 L492 659 L457 630 L424 659 L408 659 Z" fill="#B9D2EE" opacity="0.55"/>
+    <rect x="436" y="668" width="16" height="20" rx="2" fill="url(#win)"/>
+    <rect x="466" y="668" width="16" height="20" rx="2" fill="url(#win)"/>
+  </g>
+
+  <!-- Snowfield rolling foreground -->
+  <path d="M0 764 C 260 722, 480 774, 760 746 C 1000 722, 1240 772, 1460 744 C 1520 738, 1570 742, 1600 750 V900 H0 Z" fill="url(#snowFront)"/>
+  <path d="M0 846 C 300 806, 640 856, 960 830 C 1220 810, 1420 850, 1600 832 V900 H0 Z" fill="#FFFFFF"/>
+  <path d="M0 846 C 300 806, 640 856, 960 830 C 1220 810, 1420 850, 1600 832" fill="none" stroke="#BFD6F2" stroke-width="3" opacity="0.6"/>
+
+  <!-- Main Christmas tree -->
+  <ellipse cx="1080" cy="770" rx="170" ry="20" fill="#7FA3C8" opacity="0.5"/>
+  <rect x="1062" y="728" width="36" height="52" rx="3" fill="#3B2416"/>
+  <path d="M1080 556 L1236 760 Q1080 792 924 760 Z" fill="url(#treeA)"/>
+  <path d="M1080 428 L1200 644 Q1080 672 960 644 Z" fill="url(#treeB)"/>
+  <path d="M1080 314 L1154 520 Q1080 548 1006 520 Z" fill="url(#treeC)"/>
+  <!-- snow on tier edges -->
+  <path d="M944 752 Q1080 784 1216 752" stroke="#FFFFFF" stroke-width="4" fill="none" opacity="0.55" stroke-linecap="round"/>
+  <path d="M978 634 Q1080 660 1182 634" stroke="#FFFFFF" stroke-width="3.4" fill="none" opacity="0.5" stroke-linecap="round"/>
+  <path d="M1020 512 Q1080 532 1140 512" stroke="#FFFFFF" stroke-width="3" fill="none" opacity="0.45" stroke-linecap="round"/>
+  <!-- dotted fairy-light garlands -->
+  <path d="M966 650 Q1080 720 1194 650" stroke="#FFE9A8" stroke-width="6" fill="none" stroke-linecap="round" stroke-dasharray="0.1 26" opacity="0.95"/>
+  <path d="M990 560 Q1080 618 1170 560" stroke="#FFD97A" stroke-width="5.4" fill="none" stroke-linecap="round" stroke-dasharray="0.1 22" opacity="0.9"/>
+  <path d="M1012 468 Q1080 512 1148 468" stroke="#FFE9A8" stroke-width="5" fill="none" stroke-linecap="round" stroke-dasharray="0.1 20" opacity="0.9"/>
+  <path d="M976 724 Q1080 772 1184 724" stroke="#FFD97A" stroke-width="6" fill="none" stroke-linecap="round" stroke-dasharray="0.1 30" opacity="0.9"/>
+  <!-- baubles with glow -->
+  <g>
+    <circle cx="1008" cy="694" r="9" fill="#C62828"/><circle cx="1005" cy="691" r="3" fill="#FFD9D9" opacity="0.7"/>
+    <circle cx="1152" cy="682" r="9" fill="#F5C542"/><circle cx="1149" cy="679" r="3" fill="#FFF8E1" opacity="0.8"/>
+    <circle cx="1080" cy="716" r="10" fill="#C62828"/><circle cx="1077" cy="713" r="3" fill="#FFD9D9" opacity="0.7"/>
+    <circle cx="1002" cy="596" r="8" fill="#F5C542"/><circle cx="999" cy="593" r="2.6" fill="#FFF8E1" opacity="0.8"/>
+    <circle cx="1156" cy="590" r="8" fill="#C62828"/><circle cx="1153" cy="587" r="2.6" fill="#FFD9D9" opacity="0.7"/>
+    <circle cx="1080" cy="606" r="8" fill="#F5C542"/><circle cx="1077" cy="603" r="2.6" fill="#FFF8E1" opacity="0.8"/>
+    <circle cx="1034" cy="494" r="7" fill="#C62828"/><circle cx="1031" cy="491" r="2.4" fill="#FFD9D9" opacity="0.7"/>
+    <circle cx="1126" cy="488" r="7" fill="#F5C542"/><circle cx="1123" cy="485" r="2.4" fill="#FFF8E1" opacity="0.8"/>
+    <circle cx="1080" cy="452" r="7" fill="#C62828"/>
+  </g>
+  <!-- star topper -->
+  <circle cx="1080" cy="266" r="52" fill="url(#goldGlow)"/>
+  <path d="M1080 220 L1093 252 L1127 256 L1101 278 L1109 313 L1080 295 L1051 313 L1059 278 L1033 256 L1067 252 Z" fill="url(#goldStar)" filter="url(#glow)"/>
+
+  <!-- Gift boxes at tree base -->
+  <g>
+    <rect x="936" y="734" width="62" height="48" rx="5" fill="#C62828"/>
+    <rect x="961" y="734" width="12" height="48" fill="#F5C542"/>
+    <rect x="936" y="752" width="62" height="12" fill="#F5C542"/>
+    <ellipse cx="957" cy="730" rx="11" ry="7" fill="#F5C542" transform="rotate(-24 957 730)"/>
+    <ellipse cx="977" cy="730" rx="11" ry="7" fill="#F5C542" transform="rotate(24 977 730)"/>
+    <circle cx="967" cy="734" r="5" fill="#FFE9A8"/>
+  </g>
+  <g>
+    <rect x="1160" y="744" width="66" height="42" rx="5" fill="#1E6B3C"/>
+    <rect x="1187" y="744" width="12" height="42" fill="#F5C542"/>
+    <rect x="1160" y="760" width="66" height="11" fill="#F5C542"/>
+    <ellipse cx="1183" cy="740" rx="11" ry="7" fill="#F5C542" transform="rotate(-24 1183 740)"/>
+    <ellipse cx="1203" cy="740" rx="11" ry="7" fill="#F5C542" transform="rotate(24 1203 740)"/>
+    <circle cx="1193" cy="744" r="5" fill="#FFE9A8"/>
+  </g>
+  <g>
+    <rect x="1004" y="760" width="48" height="38" rx="5" fill="#1D4E89"/>
+    <rect x="1023" y="760" width="10" height="38" fill="#F5C542"/>
+    <rect x="1004" y="775" width="48" height="9" fill="#F5C542"/>
+  </g>
+
+  <!-- Snowman -->
+  <g transform="translate(1326,770)">
+    <ellipse cx="0" cy="62" rx="62" ry="12" fill="#8FAAC8" opacity="0.5"/>
+    <circle cx="0" cy="20" r="44" fill="url(#snowmanG)"/>
+    <circle cx="0" cy="-38" r="30" fill="url(#snowmanG)"/>
+    <circle cx="0" cy="-78" r="20" fill="url(#snowmanG)"/>
+    <rect x="-19" y="-109" width="38" height="8" rx="3" fill="#0F2540"/>
+    <rect x="-13" y="-136" width="26" height="28" rx="4" fill="#0F2540"/>
+    <rect x="-13" y="-120" width="26" height="8" fill="#C62828"/>
+    <circle cx="-7" cy="-82" r="2.6" fill="#0F2540"/>
+    <circle cx="7" cy="-82" r="2.6" fill="#0F2540"/>
+    <path d="M0 -76 L17 -71 L0 -67 Z" fill="#F97316"/>
+    <path d="M-22 -54 Q0 -42 22 -54" stroke="#C62828" stroke-width="9" fill="none" stroke-linecap="round"/>
+    <rect x="9" y="-52" width="9" height="27" rx="4" fill="#C62828"/>
+    <circle cx="0" cy="-2" r="4" fill="#0F2540"/>
+    <circle cx="0" cy="19" r="4" fill="#0F2540"/>
+    <circle cx="0" cy="40" r="4" fill="#0F2540"/>
+    <path d="M-40 8 L-78 -10 M-78 -10 L-91 -24 M-78 -10 L-93 -5" stroke="#3B2416" stroke-width="5" stroke-linecap="round"/>
+    <path d="M40 8 L78 -10 M78 -10 L91 -24 M78 -10 L93 -5" stroke="#3B2416" stroke-width="5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Falling snow -->
+  <g fill="#FFFFFF">
+    <circle cx="90" cy="200" r="3.4" opacity="0.85"/><circle cx="180" cy="330" r="2.4" opacity="0.7"/>
+    <circle cx="300" cy="180" r="4" opacity="0.85"/><circle cx="390" cy="300" r="2.6" opacity="0.65"/>
+    <circle cx="480" cy="160" r="3" opacity="0.8"/><circle cx="560" cy="360" r="4.4" opacity="0.8"/>
+    <circle cx="650" cy="240" r="2.8" opacity="0.7"/><circle cx="740" cy="380" r="3.6" opacity="0.8"/>
+    <circle cx="840" cy="200" r="4.2" opacity="0.85"/><circle cx="920" cy="340" r="2.8" opacity="0.7"/>
+    <circle cx="1010" cy="250" r="3.4" opacity="0.8"/><circle cx="1120" cy="380" r="4" opacity="0.8"/>
+    <circle cx="1220" cy="310" r="2.6" opacity="0.65"/><circle cx="1330" cy="400" r="4.4" opacity="0.8"/>
+    <circle cx="1460" cy="270" r="3" opacity="0.8"/><circle cx="1540" cy="380" r="3.6" opacity="0.75"/>
+    <circle cx="60" cy="470" r="3" opacity="0.7"/><circle cx="200" cy="500" r="4" opacity="0.75"/>
+    <circle cx="360" cy="450" r="2.6" opacity="0.6"/><circle cx="520" cy="520" r="3.8" opacity="0.7"/>
+    <circle cx="700" cy="470" r="3" opacity="0.65"/><circle cx="860" cy="540" r="4.2" opacity="0.75"/>
+    <circle cx="980" cy="470" r="2.8" opacity="0.6"/><circle cx="1300" cy="520" r="3.4" opacity="0.7"/>
+    <circle cx="1480" cy="560" r="3" opacity="0.65"/><circle cx="1570" cy="180" r="2.4" opacity="0.6"/>
+    <circle cx="20" cy="130" r="2.6" opacity="0.65"/><circle cx="470" cy="60" r="2.2" opacity="0.55"/>
+    <circle cx="770" cy="90" r="2.6" opacity="0.6"/><circle cx="1040" cy="140" r="2.2" opacity="0.55"/>
+    <circle cx="1590" cy="470" r="2.8" opacity="0.65"/><circle cx="150" cy="620" r="3.2" opacity="0.6"/>
+    <circle cx="620" cy="640" r="2.8" opacity="0.55"/><circle cx="1250" cy="650" r="3.2" opacity="0.6"/>
+  </g>
+
+  <!-- Soft golden bokeh -->
+  <g filter="url(#blurMed)" fill="#FFD97A">
+    <circle cx="150" cy="700" r="14" opacity="0.28"/>
+    <circle cx="240" cy="720" r="9" opacity="0.22"/>
+    <circle cx="1200" cy="740" r="12" opacity="0.22"/>
+    <circle cx="1320" cy="720" r="8" opacity="0.2"/>
+    <circle cx="700" cy="740" r="10" opacity="0.16"/>
+  </g>
+
+  <!-- Cinematic vignette -->
+  <rect width="1600" height="900" fill="url(#vignette)"/>
+</svg>

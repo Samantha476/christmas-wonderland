@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 400 400">
+  <!-- Christmas Wonderland 2026 — gallery: glowing festive fairy lights (original artwork) -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#061510"/>
+      <stop offset="0.5" stop-color="#0B2433"/>
+      <stop offset="1" stop-color="#102A4C"/>
+    </linearGradient>
+    <radialGradient id="warm" cx="0.5" cy="0.45" r="0.55">
+      <stop offset="0" stop-color="#FFD97A" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#FFD97A" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="leafG" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2F9259"/>
+      <stop offset="1" stop-color="#14532D"/>
+    </linearGradient>
+    <linearGradient id="leafG2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#237A47"/>
+      <stop offset="1" stop-color="#0F3B26"/>
+    </linearGradient>
+    <radialGradient id="vignette" cx="0.5" cy="0.45" r="0.75">
+      <stop offset="0.55" stop-color="#020810" stop-opacity="0"/>
+      <stop offset="1" stop-color="#020810" stop-opacity="0.55"/>
+    </radialGradient>
+    <filter id="blur" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+    <g id="bulb">
+      <circle cx="0" cy="2" r="28" fill="currentColor" opacity="0.14"/>
+      <circle cx="0" cy="2" r="17" fill="currentColor" opacity="0.24"/>
+      <rect x="-5.5" y="-25" width="11" height="11" rx="2.5" fill="#1C2A36"/>
+      <rect x="-7" y="-17" width="14" height="5" rx="2" fill="#33485C"/>
+      <ellipse cx="0" cy="0" rx="11.5" ry="15.5" fill="currentColor"/>
+      <ellipse cx="-3.6" cy="-6" rx="3.6" ry="5.2" fill="#FFFFFF" opacity="0.7"/>
+      <path d="M-10 5 Q 0 17 10 5" fill="none" stroke="#FFFFFF" stroke-width="2" opacity="0.28"/>
+    </g>
+    <g id="holly">
+      <path d="M0 0 C 30 -14 70 -8 92 14 C 62 30 26 26 0 0 Z" fill="url(#leafG)"/>
+      <path d="M10 4 C 36 -2 64 4 84 13" stroke="#7CD79E" stroke-width="2" fill="none" opacity="0.55"/>
+      <path d="M26 26 C 40 -2 72 -14 100 -10 C 92 18 64 36 26 26 Z" fill="url(#leafG2)"/>
+      <path d="M34 22 C 54 12 76 2 94 -6" stroke="#7CD79E" stroke-width="2" fill="none" opacity="0.45"/>
+      <circle cx="30" cy="10" r="5.5" fill="#C62828"/>
+      <circle cx="42" cy="21" r="5" fill="#E53935"/>
+      <circle cx="20" cy="22" r="4.5" fill="#E53935"/>
+      <circle cx="28.4" cy="8.4" r="1.7" fill="#FFD9D9" opacity="0.8"/>
+      <circle cx="40.6" cy="19.6" r="1.5" fill="#FFD9D9" opacity="0.8"/>
+    </g>
+  </defs>
+
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <rect width="400" height="400" fill="url(#warm)"/>
+
+  <!-- Soft bokeh behind the lights -->
+  <g filter="url(#blur)">
+    <circle cx="60" cy="70" r="18" fill="#FF5252" opacity="0.22"/>
+    <circle cx="340" cy="120" r="20" fill="#F5C542" opacity="0.2"/>
+    <circle cx="70" cy="210" r="16" fill="#69F0AE" opacity="0.16"/>
+    <circle cx="330" cy="240" r="18" fill="#40C4FF" opacity="0.16"/>
+    <circle cx="200" cy="150" r="26" fill="#FFD97A" opacity="0.14"/>
+    <circle cx="110" cy="340" r="16" fill="#FFD97A" opacity="0.16"/>
+    <circle cx="300" cy="340" r="18" fill="#FF5252" opacity="0.14"/>
+  </g>
+
+  <!-- Wires -->
+  <g fill="none" stroke="#0A1712" stroke-width="5" stroke-linecap="round">
+    <path d="M-6 36 Q 200 150 406 36"/>
+    <path d="M-6 160 Q 200 290 406 160"/>
+    <path d="M-6 340 Q 200 230 406 340"/>
+  </g>
+
+  <!-- String A -->
+  <use href="#bulb" xlink:href="#bulb" x="50" y="77" color="#FF5252"/>
+  <use href="#bulb" xlink:href="#bulb" x="100" y="95" color="#FFD54F"/>
+  <use href="#bulb" xlink:href="#bulb" x="150" y="105" color="#69F0AE"/>
+  <use href="#bulb" xlink:href="#bulb" x="200" y="109" color="#FFF3C4"/>
+  <use href="#bulb" xlink:href="#bulb" x="250" y="105" color="#69F0AE"/>
+  <use href="#bulb" xlink:href="#bulb" x="300" y="95" color="#FFD54F"/>
+  <use href="#bulb" xlink:href="#bulb" x="350" y="77" color="#FF5252"/>
+
+  <!-- String B -->
+  <use href="#bulb" xlink:href="#bulb" x="50" y="204" color="#F5C542"/>
+  <use href="#bulb" xlink:href="#bulb" x="100" y="225" color="#FF5252"/>
+  <use href="#bulb" xlink:href="#bulb" x="150" y="237" color="#40C4FF"/>
+  <use href="#bulb" xlink:href="#bulb" x="200" y="241" color="#FFD54F"/>
+  <use href="#bulb" xlink:href="#bulb" x="250" y="237" color="#40C4FF"/>
+  <use href="#bulb" xlink:href="#bulb" x="300" y="225" color="#FF5252"/>
+  <use href="#bulb" xlink:href="#bulb" x="350" y="204" color="#F5C542"/>
+
+  <!-- String C -->
+  <use href="#bulb" xlink:href="#bulb" x="50" y="332" color="#69F0AE"/>
+  <use href="#bulb" xlink:href="#bulb" x="100" y="315" color="#FFD54F"/>
+  <use href="#bulb" xlink:href="#bulb" x="150" y="305" color="#FF5252"/>
+  <use href="#bulb" xlink:href="#bulb" x="200" y="301" color="#FFF3C4"/>
+  <use href="#bulb" xlink:href="#bulb" x="250" y="305" color="#FF5252"/>
+  <use href="#bulb" xlink:href="#bulb" x="300" y="315" color="#FFD54F"/>
+  <use href="#bulb" xlink:href="#bulb" x="350" y="332" color="#69F0AE"/>
+
+  <!-- Holly corners -->
+  <use href="#holly" xlink:href="#holly" transform="translate(12,12) scale(0.95)"/>
+  <use href="#holly" xlink:href="#holly" transform="translate(388,388) rotate(180) scale(0.95)"/>
+
+  <!-- Sparkles -->
+  <g fill="#FFFFFF">
+    <path d="M120 168 l3 9 9 3 -9 3 -3 9 -3 -9 -9 -3 9 -3 Z" opacity="0.85"/>
+    <path d="M286 150 l3 9 9 3 -9 3 -3 9 -3 -9 -9 -3 9 -3 Z" opacity="0.8"/>
+    <path d="M80 288 l2.4 7 7 2.4 -7 2.4 -2.4 7 -2.4 -7 -7 -2.4 7 -2.4 Z" opacity="0.7"/>
+    <path d="M322 286 l2.4 7 7 2.4 -7 2.4 -2.4 7 -2.4 -7 -7 -2.4 7 -2.4 Z" opacity="0.7"/>
+    <circle cx="240" cy="44" r="2" opacity="0.7"/><circle cx="160" cy="34" r="1.6" opacity="0.6"/>
+    <circle cx="330" cy="48" r="1.8" opacity="0.65"/><circle cx="70" cy="142" r="1.8" opacity="0.6"/>
+    <circle cx="318" cy="132" r="1.6" opacity="0.55"/><circle cx="204" cy="176" r="2" opacity="0.6"/>
+  </g>
+
+  <rect width="400" height="400" fill="url(#vignette)"/>
+</svg>
